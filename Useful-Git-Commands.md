@@ -8,9 +8,9 @@ While you can make a diff of changes and drop it into the other repository, it i
     Command: git format-patch \<hash1>..\<hash2> --stdout > file.patch
     - hash1 is the parent of the oldest commit we want to take
     - hash2 is the newest commit we want
-    - this can also take single commits, branches, or whatever your favorite way to specify commit ranges
+    - this can also take single commits, branches, or whatever your favorite way is to specify commit ranges
 
-    For example, given the following git history:
+    For example, given the following git history in GRRBase:
 ~~~
     * e26245b (HEAD -> main, origin/main, origin/HEAD) Add high frequency odometry (#27)
     * f510f13 Add SysId Chracterization to SwerveBase (#26)
@@ -23,3 +23,7 @@ While you can make a diff of changes and drop it into the other repository, it i
 ~~~
 
     If we want everything from \'Add swerve documentation\' and newer run: git format-patch e3c1ed1..HEAD --stdout > test.patch
+1. Add a repository as a separate remote origin
+    While not technically necessary, if you run into any merge conflicts, git will not be able to generate the nice merge conflict resolution unless you let your destination have a pointer to the repository that sourced the change.
+    1. Grab the url of the source repository i.e. https://github.com/Greater-Rochester-Robotics/GRRBase
+    1. Choose a unique name to refer to your repository i.e. GRRBase-origin

@@ -1,0 +1,1 @@
+The goal of the GRRBase repository is to hold non-competition specific code. This does not load onto any of our existing robots, but it's intention is to be forkable to start up a new robot code base with minimal changes. Any optimizations made during build season should be ported back to this code base.

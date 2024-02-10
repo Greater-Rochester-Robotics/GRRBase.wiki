@@ -5,7 +5,7 @@ While you can make a diff of changes and drop it into the other repository, it i
 
 ## Make the patch
 
-Command: ```git format-patch \<hash1>..\<hash2> --stdout > file.patch```
+Command: ```git format-patch <hash1>..<hash2> --stdout > file.patch```
 - hash1 is the parent of the oldest commit we want to take
 - hash2 is the newest commit we want
 - this can also take single commits, branches, or whatever your favorite way is to specify commit ranges
